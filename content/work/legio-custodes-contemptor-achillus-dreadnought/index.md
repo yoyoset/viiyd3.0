@@ -1,14 +1,14 @@
 ---
 title: "Legio Custodes: Contemptor-Achillus Dreadnought"
-summary: "Adeptus Custodes Contemptor-Achillus Dreadnought in burnished Auramite gold, wielding the Achillus Dreadspear, shot from 8 angles plus a 360° turntable."
-share_caption: "Custodes gold is forgiving from a meter away and unforgiving at macro distance.
+summary: "Adeptus Custodes Contemptor-Achillus Dreadnought painted as client sub-assemblies in burnished Auramite gold, dry-fitted with Blu-Tack for photography, shot from 8 angles plus a 360° turntable."
+share_caption: "Custodes gold is forgiving from a meter away and unforgiving at macro distance — and this one was a client sub-assembly commission.
 
-On the Contemptor-Achillus, almost every plate carries raised filigree, aquila wings, and rivets. If the gold goes on too thick, those carvings turn soft; if the recess shade pools, the sheen goes muddy. The balance here is keeping the gold warm and clean across the curved greaves and pauldrons while letting steel joints, the black Dreadspear haft, and the blue and red gems break up the silhouette.
+Since the client wanted to handle final posing and gluing themselves, all the limbs and the Achillus Dreadspear were painted separately so every undercut and inner joint stayed reachable. For the photos and turntable, it is just temporarily tacked together with Blu-Tack — that is the bit of putty you can spot in the arm joints.
 
-The white-and-red heraldry shield on the left shoulder is one of those small spots that anchors the whole upper body once you spin it around.
+On the Contemptor-Achillus, almost every plate carries raised filigree, aquila wings, and rivets. Keeping the gold warm and clean across the curved greaves and pauldrons while letting steel joints, the black Dreadspear haft, and the blue and red gems break up the silhouette makes all the difference.
 
-If you have a Custodes walker or Forge World centerpiece waiting on the shelf, feel free to send photos over and we can work out how far to push it."
-tags: ["Warhammer 40,000", "Adeptus Custodes", "Contemptor-Achillus Dreadnought", "Dreadnought", "Commission"]
+If you have a Forge World walker you want painted in sub-assemblies so you can pose or magnetize it yourself, send photos over and we can work out the split."
+tags: ["Warhammer 40,000", "Adeptus Custodes", "Contemptor-Achillus Dreadnought", "Dreadnought", "Sub-Assembly", "Commission"]
 date: 2026-12-04T14:45:00+08:00
 cover: "https://photo.viiyd.com/2026/12/achillus/viiyd20261204achillus_01.webp"
 layout: "project"
@@ -32,7 +32,7 @@ palette:
   - name: "Gems & heraldry"
     role: "DETAIL"
     hex: "#C4716B"
-description: "Warhammer 40K Adeptus Custodes commission: Contemptor-Achillus Dreadnought in Auramite gold with Achillus Dreadspear. 8 photos and a 360° turntable video."
+description: "Warhammer 40K Adeptus Custodes sub-assembly commission: Contemptor-Achillus Dreadnought in Auramite gold, temporarily dry-fitted with Blu-Tack for 8 studio photos and a 360° turntable."
 ---
 
 <div class="image-grid">
