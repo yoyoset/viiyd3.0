@@ -10,11 +10,11 @@ share_caption: "大件树脂载具最怕的就是大面积光面装甲——没�
 如果您手里也有想做干净金属漆面与分色的大比例载具或运兵车，欢迎发图过来聊聊。"
 tags: ["战锤 40,000", "禁军", "克洛努斯反重力运兵车", "运兵车", "载具", "委托"]
 date: 2026-12-06T23:00:00+08:00
-cover: "https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_01.webp"
+cover: "https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_01.webp"
 layout: "project"
 optimized: true
 photos: 8
-video_360: "https://photo.viiyd.com/video/caladius.mp4"
+video_360: "https://photo.viiyd.com/video/coronus.mp4"
 tier: "Master"
 system: "40k"
 delivered: "2026.12"
@@ -36,12 +36,12 @@ description: "战锤40K禁军委托：克洛努斯反重力运兵车，金色弧
 ---
 
 <div class="image-grid">
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_01.webp" title="克洛努斯反重力运兵车 正面" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_02.webp" title="克洛努斯反重力运兵车 左前视角" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_03.webp" title="克洛努斯反重力运兵车 左侧" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_04.webp" title="克洛努斯反重力运兵车 左后视角" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_05.webp" title="克洛努斯反重力运兵车 背面" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_06.webp" title="克洛努斯反重力运兵车 右后视角" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_07.webp" title="克洛努斯反重力运兵车 右侧" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_08.webp" title="克洛努斯反重力运兵车 右前视角" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_01.webp" title="克洛努斯反重力运兵车 正面" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_02.webp" title="克洛努斯反重力运兵车 左前视角" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_03.webp" title="克洛努斯反重力运兵车 左侧" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_04.webp" title="克洛努斯反重力运兵车 左后视角" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_05.webp" title="克洛努斯反重力运兵车 背面" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_06.webp" title="克洛努斯反重力运兵车 右后视角" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_07.webp" title="克洛努斯反重力运兵车 右侧" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_08.webp" title="克洛努斯反重力运兵车 右前视角" >}}
 </div>

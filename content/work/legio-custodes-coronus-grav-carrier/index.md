@@ -10,11 +10,11 @@ The silver turbine grilles, rear thrusters, and underside grav-plates break up t
 If you have a Custodes vehicle waiting on the shelf that needs clean metallic panels and crisp trim, send a photo over and we can talk through the finish."
 tags: ["Warhammer 40,000", "Adeptus Custodes", "Coronus Grav-Carrier", "Transport", "Vehicle", "Commission"]
 date: 2026-12-06T23:00:00+08:00
-cover: "https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_01.webp"
+cover: "https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_01.webp"
 layout: "project"
 optimized: true
 photos: 8
-video_360: "https://photo.viiyd.com/video/caladius.mp4"
+video_360: "https://photo.viiyd.com/video/coronus.mp4"
 tier: "Master"
 system: "40k"
 delivered: "2026.12"
@@ -36,12 +36,12 @@ description: "Warhammer 40K Adeptus Custodes commission: Coronus Grav-Carrier in
 ---
 
 <div class="image-grid">
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_01.webp" title="Coronus Grav-Carrier - Front" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_02.webp" title="Coronus Grav-Carrier - Front Three-Quarter" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_03.webp" title="Coronus Grav-Carrier - Left Side" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_04.webp" title="Coronus Grav-Carrier - Rear Left" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_05.webp" title="Coronus Grav-Carrier - Rear" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_06.webp" title="Coronus Grav-Carrier - Rear Right" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_07.webp" title="Coronus Grav-Carrier - Right Side" >}}
-{{< lightbox src="https://photo.viiyd.com/2026/12/caladius/viiyd20261206caladius_08.webp" title="Coronus Grav-Carrier - Front Right" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_01.webp" title="Coronus Grav-Carrier - Front" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_02.webp" title="Coronus Grav-Carrier - Front Three-Quarter" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_03.webp" title="Coronus Grav-Carrier - Left Side" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_04.webp" title="Coronus Grav-Carrier - Rear Left" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_05.webp" title="Coronus Grav-Carrier - Rear" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_06.webp" title="Coronus Grav-Carrier - Rear Right" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_07.webp" title="Coronus Grav-Carrier - Right Side" >}}
+{{< lightbox src="https://photo.viiyd.com/2026/12/coronus/viiyd20261207coronus_08.webp" title="Coronus Grav-Carrier - Front Right" >}}
 </div>
