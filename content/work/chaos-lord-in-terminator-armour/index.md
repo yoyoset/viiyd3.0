@@ -9,7 +9,7 @@ Add in the open tome at the hip, the combi-melta with its chain-bayonet, and the
 
 If you have a Chaos character sitting on the desk waiting for a Black Legion or custom warband scheme, send a photo over and we can talk through the finish."
 tags: ["Warhammer 40,000", "Chaos Space Marines", "Black Legion", "Chaos Lord", "Terminator Armour", "Commission"]
-date: 2026-12-30T23:50:00+08:00
+date: 2026-12-30T23:30:00+08:00
 cover: "https://photo.viiyd.com/2026/12/chaoslord/viiyd20261230chaoslord_01.webp"
 layout: "project"
 optimized: true

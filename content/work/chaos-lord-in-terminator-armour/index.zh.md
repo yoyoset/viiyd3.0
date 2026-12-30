@@ -9,7 +9,7 @@ share_caption: "黑色军团的黑金终结者领主看着经典，实际棚拍�
 
 如果您手里也有待涂装的混沌领主或黑军团英雄模型，欢迎发图过来聊聊配色和做法。"
 tags: ["战锤 40,000", "混沌星际战士", "黑色军团", "混沌领主", "终结者装甲", "委托"]
-date: 2026-12-30T23:50:00+08:00
+date: 2026-12-30T23:30:00+08:00
 cover: "https://photo.viiyd.com/2026/12/chaoslord/viiyd20261230chaoslord_01.webp"
 layout: "project"
 optimized: true
